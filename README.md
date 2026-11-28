@@ -1,4 +1,4 @@
-# MAY2026-Team-104 — Library Management System
+# Library Management System
 
 A full-stack library management system with role-based access for **Members**, **Librarians**, and **Admins**. The backend is a FastAPI + PostgreSQL REST API; the frontend is a React (Vite) single-page application. Physical and e-book circulation are modeled as a single, coherent workflow: every borrow (physical or e-book) is a **request** that a librarian approves, physical returns are always librarian-processed, e-book returns are self-service, and reservations are fulfilled automatically in FIFO order the moment a copy becomes free.
 
@@ -124,6 +124,8 @@ alembic upgrade head
 
 (Optional) Seed sample data:
 
+> `seed_dashboard_data.py` also needs user accounts that `seed_users.py` does not create, so it stops with a "Missing users" message unless they already exist.
+
 ```bash
 python seed_users.py
 python seed_books.py
@@ -152,8 +154,11 @@ The app will be available at `http://localhost:5173`.
 
 ```bash
 cd backend
+pip install pytest httpx
 pytest
 ```
+
+The tests use the database configured in `.env` and need seeded users and books. Use a separate test database. They expect a librarian account at `librarian@gmail.com`, while `seed_users.py` creates `library@gmail.com`.
 
 ## Borrow & Reservation Workflow
 
