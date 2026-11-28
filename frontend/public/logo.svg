@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" width="340" height="96">
+  <defs>
+    <linearGradient id="libhub-badge" x1="0" y1="0" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="88" height="88" rx="20" fill="url(#libhub-badge)"/>
+
+  <!-- open book: two flat pages meeting at a center spine -->
+  <g transform="translate(4,4)">
+    <polygon points="19,29 39,20 39,60 19,69" fill="#ffffff" fill-opacity="0.96" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="69,29 49,20 49,60 69,69" fill="#ffffff" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="44" y1="18.5" x2="44" y2="61.5" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- hub node: a small orbiting dot -->
+    <circle cx="65" cy="21" r="7" fill="none" stroke="#ffffff" stroke-width="1.7" opacity="0.65"/>
+    <circle cx="65" cy="21" r="3.2" fill="#ffffff"/>
+  </g>
+
+  <text x="112" y="52" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" fill="#0f172a">LibHub</text>
+  <text x="113" y="74" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500" fill="#64748b" letter-spacing="0.5">Smart Library Platform</text>
+</svg>
